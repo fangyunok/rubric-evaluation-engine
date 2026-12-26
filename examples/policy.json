@@ -1,0 +1,217 @@
+{
+  "schema": 1,
+  "revision": "catalog-safe",
+  "minimum_pct": 80,
+  "tasks": {
+    "loan_gaps": {
+      "group": "greenfield",
+      "checks": {
+        "empty": {
+          "label": "没有借展时给出完整空档",
+          "axis": "边界与兼容",
+          "points": 1,
+          "required": false
+        },
+        "clipped": {
+          "label": "裁剪到查询区间",
+          "axis": "核心行为",
+          "points": 4,
+          "required": true
+        },
+        "touching": {
+          "label": "处理重叠和相邻区间",
+          "axis": "核心行为",
+          "points": 2,
+          "required": false
+        },
+        "unordered": {
+          "label": "乱序及重复不改变结果和原输入",
+          "axis": "组合场景",
+          "points": 2,
+          "required": false
+        },
+        "invalid": {
+          "label": "拒绝时间倒置",
+          "axis": "边界与兼容",
+          "points": 1,
+          "required": false
+        }
+      }
+    },
+    "visit_peaks": {
+      "group": "greenfield",
+      "checks": {
+        "empty": {
+          "label": "无人入场时返回空结果",
+          "axis": "边界与兼容",
+          "points": 1,
+          "required": false
+        },
+        "overlap": {
+          "label": "计算同时在场人数峰值",
+          "axis": "核心行为",
+          "points": 4,
+          "required": true
+        },
+        "ties": {
+          "label": "保留所有不连续的并列峰值",
+          "axis": "核心行为",
+          "points": 2,
+          "required": false
+        },
+        "plateaus": {
+          "label": "合并同一峰值的连续时段",
+          "axis": "组合场景",
+          "points": 2,
+          "required": false
+        },
+        "invalid": {
+          "label": "拒绝非法人次和起止时间",
+          "axis": "边界与兼容",
+          "points": 1,
+          "required": false
+        }
+      }
+    },
+    "tray_batches": {
+      "group": "greenfield",
+      "checks": {
+        "empty": {
+          "label": "空清单无需装盘",
+          "axis": "边界与兼容",
+          "points": 1,
+          "required": false
+        },
+        "ordered": {
+          "label": "按原始顺序逐个装盘",
+          "axis": "核心行为",
+          "points": 4,
+          "required": true
+        },
+        "limits": {
+          "label": "同时满足承重和件数限制",
+          "axis": "核心行为",
+          "points": 2,
+          "required": false
+        },
+        "duplicates": {
+          "label": "同名标本不丢失",
+          "axis": "组合场景",
+          "points": 2,
+          "required": false
+        },
+        "invalid": {
+          "label": "拒绝非法上限或单件超重",
+          "axis": "边界与兼容",
+          "points": 1,
+          "required": false
+        }
+      }
+    },
+    "gallery_hours": {
+      "group": "repository",
+      "checks": {
+        "weekly": {
+          "label": "保留原有每周开放时段",
+          "axis": "边界与兼容",
+          "points": 1,
+          "required": false
+        },
+        "override": {
+          "label": "指定日期的时刻表优先",
+          "axis": "核心行为",
+          "points": 4,
+          "required": true
+        },
+        "closed": {
+          "label": "临时闭馆仅覆盖指定日",
+          "axis": "核心行为",
+          "points": 2,
+          "required": false
+        },
+        "rollover": {
+          "label": "按开馆日处理跨夜时段",
+          "axis": "组合场景",
+          "points": 2,
+          "required": false
+        },
+        "invalid": {
+          "label": "校验有效时刻表的起止时间",
+          "axis": "边界与兼容",
+          "points": 1,
+          "required": false
+        }
+      }
+    },
+    "label_index": {
+      "group": "repository",
+      "checks": {
+        "legacy": {
+          "label": "保留完整标签查找",
+          "axis": "边界与兼容",
+          "points": 1,
+          "required": false
+        },
+        "unicode": {
+          "label": "兼容不同字形与空白",
+          "axis": "核心行为",
+          "points": 4,
+          "required": true
+        },
+        "aliases": {
+          "label": "别名可查且忽略空白",
+          "axis": "核心行为",
+          "points": 2,
+          "required": false
+        },
+        "collisions": {
+          "label": "重名结果稳定且不会互相污染",
+          "axis": "组合场景",
+          "points": 2,
+          "required": false
+        },
+        "rebuild": {
+          "label": "重建索引后旧展签不再可查",
+          "axis": "边界与兼容",
+          "points": 1,
+          "required": true
+        }
+      }
+    },
+    "loan_desk": {
+      "group": "repository",
+      "checks": {
+        "legacy": {
+          "label": "库存状态独立于原始字典",
+          "axis": "边界与兼容",
+          "points": 1,
+          "required": false
+        },
+        "reserve": {
+          "label": "预约扣减可借数量",
+          "axis": "核心行为",
+          "points": 4,
+          "required": true
+        },
+        "conflict": {
+          "label": "重复或冲突的预约不会超借",
+          "axis": "核心行为",
+          "points": 2,
+          "required": false
+        },
+        "release": {
+          "label": "释放预约后正确归还库存",
+          "axis": "组合场景",
+          "points": 2,
+          "required": false
+        },
+        "atomicity": {
+          "label": "组合请求失败时不留下部分扣减",
+          "axis": "边界与兼容",
+          "points": 1,
+          "required": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "suite": "rubric-evaluation-engine-8df6d20f823b14d7",
+  "version": "baseline",
+  "cases": [
+    {
+      "id": "gallery_hours",
+      "group": "repository",
+      "passed": true,
+      "detail": "8/10 分 · 未通过 rollover · 关键项失败 无 · pass"
+    },
+    {
+      "id": "label_index",
+      "group": "repository",
+      "passed": false,
+      "detail": "4/10 分 · 未通过 collisions, unicode · 关键项失败 unicode · blocked"
+    },
+    {
+      "id": "loan_desk",
+      "group": "repository",
+      "passed": true,
+      "detail": "10/10 分 · 未通过 无 · 关键项失败 无 · pass"
+    },
+    {
+      "id": "loan_gaps",
+      "group": "greenfield",
+      "passed": true,
+      "detail": "10/10 分 · 未通过 无 · 关键项失败 无 · pass"
+    },
+    {
+      "id": "tray_batches",
+      "group": "greenfield",
+      "passed": true,
+      "detail": "8/10 分 · 未通过 limits · 关键项失败 无 · pass"
+    },
+    {
+      "id": "visit_peaks",
+      "group": "greenfield",
+      "passed": false,
+      "detail": "6/10 分 · 未通过 plateaus, ties · 关键项失败 无 · below_minimum"
+    }
+  ]
+}

@@ -1,0 +1,777 @@
+{
+  "matrix": {
+    "catalog-safe": {
+      "baseline": {
+        "policy": "catalog-safe",
+        "policy_sha256": "8df6d20f823b14d7403724f5af8e40b7dd0fe2d775962f6957d08f341da8b6f2",
+        "evidence_sha256": "faf3a6171fe382e76e1da56d487cd5bcba4033af203cfd29901aac83bdcb6aa3",
+        "count": 6,
+        "passed": 4,
+        "overall_pct": 76.67,
+        "tasks": [
+          {
+            "id": "gallery_hours",
+            "group": "repository",
+            "earned": 8,
+            "total": 10,
+            "score_pct": 80.0,
+            "status": "pass",
+            "failed": [
+              "rollover"
+            ],
+            "blockers": [],
+            "pending": [],
+            "axes": {
+              "核心行为": {
+                "earned": 6,
+                "possible": 6,
+                "pending": 0
+              },
+              "边界与兼容": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "组合场景": {
+                "earned": 0,
+                "possible": 2,
+                "pending": 0
+              }
+            }
+          },
+          {
+            "id": "label_index",
+            "group": "repository",
+            "earned": 4,
+            "total": 10,
+            "score_pct": 40.0,
+            "status": "blocked",
+            "failed": [
+              "collisions",
+              "unicode"
+            ],
+            "blockers": [
+              "unicode"
+            ],
+            "pending": [],
+            "axes": {
+              "核心行为": {
+                "earned": 2,
+                "possible": 6,
+                "pending": 0
+              },
+              "组合场景": {
+                "earned": 0,
+                "possible": 2,
+                "pending": 0
+              },
+              "边界与兼容": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              }
+            }
+          },
+          {
+            "id": "loan_desk",
+            "group": "repository",
+            "earned": 10,
+            "total": 10,
+            "score_pct": 100.0,
+            "status": "pass",
+            "failed": [],
+            "blockers": [],
+            "pending": [],
+            "axes": {
+              "边界与兼容": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "核心行为": {
+                "earned": 6,
+                "possible": 6,
+                "pending": 0
+              },
+              "组合场景": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              }
+            }
+          },
+          {
+            "id": "loan_gaps",
+            "group": "greenfield",
+            "earned": 10,
+            "total": 10,
+            "score_pct": 100.0,
+            "status": "pass",
+            "failed": [],
+            "blockers": [],
+            "pending": [],
+            "axes": {
+              "核心行为": {
+                "earned": 6,
+                "possible": 6,
+                "pending": 0
+              },
+              "边界与兼容": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "组合场景": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              }
+            }
+          },
+          {
+            "id": "tray_batches",
+            "group": "greenfield",
+            "earned": 8,
+            "total": 10,
+            "score_pct": 80.0,
+            "status": "pass",
+            "failed": [
+              "limits"
+            ],
+            "blockers": [],
+            "pending": [],
+            "axes": {
+              "组合场景": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "边界与兼容": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "核心行为": {
+                "earned": 4,
+                "possible": 6,
+                "pending": 0
+              }
+            }
+          },
+          {
+            "id": "visit_peaks",
+            "group": "greenfield",
+            "earned": 6,
+            "total": 10,
+            "score_pct": 60.0,
+            "status": "below_minimum",
+            "failed": [
+              "plateaus",
+              "ties"
+            ],
+            "blockers": [],
+            "pending": [],
+            "axes": {
+              "边界与兼容": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "核心行为": {
+                "earned": 4,
+                "possible": 6,
+                "pending": 0
+              },
+              "组合场景": {
+                "earned": 0,
+                "possible": 2,
+                "pending": 0
+              }
+            }
+          }
+        ]
+      },
+      "candidate": {
+        "policy": "catalog-safe",
+        "policy_sha256": "8df6d20f823b14d7403724f5af8e40b7dd0fe2d775962f6957d08f341da8b6f2",
+        "evidence_sha256": "8db48f0e821ba4427c998835a49bcc9bcc25236b3c489ad585c40cac2fef3580",
+        "count": 6,
+        "passed": 5,
+        "overall_pct": 98.33,
+        "tasks": [
+          {
+            "id": "gallery_hours",
+            "group": "repository",
+            "earned": 10,
+            "total": 10,
+            "score_pct": 100.0,
+            "status": "pass",
+            "failed": [],
+            "blockers": [],
+            "pending": [],
+            "axes": {
+              "核心行为": {
+                "earned": 6,
+                "possible": 6,
+                "pending": 0
+              },
+              "边界与兼容": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "组合场景": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              }
+            }
+          },
+          {
+            "id": "label_index",
+            "group": "repository",
+            "earned": 9,
+            "total": 10,
+            "score_pct": 90.0,
+            "status": "blocked",
+            "failed": [
+              "rebuild"
+            ],
+            "blockers": [
+              "rebuild"
+            ],
+            "pending": [],
+            "axes": {
+              "核心行为": {
+                "earned": 6,
+                "possible": 6,
+                "pending": 0
+              },
+              "组合场景": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "边界与兼容": {
+                "earned": 1,
+                "possible": 2,
+                "pending": 0
+              }
+            }
+          },
+          {
+            "id": "loan_desk",
+            "group": "repository",
+            "earned": 10,
+            "total": 10,
+            "score_pct": 100.0,
+            "status": "pass",
+            "failed": [],
+            "blockers": [],
+            "pending": [],
+            "axes": {
+              "边界与兼容": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "核心行为": {
+                "earned": 6,
+                "possible": 6,
+                "pending": 0
+              },
+              "组合场景": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              }
+            }
+          },
+          {
+            "id": "loan_gaps",
+            "group": "greenfield",
+            "earned": 10,
+            "total": 10,
+            "score_pct": 100.0,
+            "status": "pass",
+            "failed": [],
+            "blockers": [],
+            "pending": [],
+            "axes": {
+              "核心行为": {
+                "earned": 6,
+                "possible": 6,
+                "pending": 0
+              },
+              "边界与兼容": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "组合场景": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              }
+            }
+          },
+          {
+            "id": "tray_batches",
+            "group": "greenfield",
+            "earned": 10,
+            "total": 10,
+            "score_pct": 100.0,
+            "status": "pass",
+            "failed": [],
+            "blockers": [],
+            "pending": [],
+            "axes": {
+              "组合场景": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "边界与兼容": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "核心行为": {
+                "earned": 6,
+                "possible": 6,
+                "pending": 0
+              }
+            }
+          },
+          {
+            "id": "visit_peaks",
+            "group": "greenfield",
+            "earned": 10,
+            "total": 10,
+            "score_pct": 100.0,
+            "status": "pass",
+            "failed": [],
+            "blockers": [],
+            "pending": [],
+            "axes": {
+              "边界与兼容": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "核心行为": {
+                "earned": 6,
+                "possible": 6,
+                "pending": 0
+              },
+              "组合场景": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              }
+            }
+          }
+        ]
+      }
+    },
+    "equal-points": {
+      "baseline": {
+        "policy": "equal-points",
+        "policy_sha256": "450920571a0371faf65488f354dd0f0d9b0ef97f9ff85bf326096d73435fa955",
+        "evidence_sha256": "faf3a6171fe382e76e1da56d487cd5bcba4033af203cfd29901aac83bdcb6aa3",
+        "count": 6,
+        "passed": 4,
+        "overall_pct": 80.0,
+        "tasks": [
+          {
+            "id": "gallery_hours",
+            "group": "repository",
+            "earned": 4,
+            "total": 5,
+            "score_pct": 80.0,
+            "status": "pass",
+            "failed": [
+              "rollover"
+            ],
+            "blockers": [],
+            "pending": [],
+            "axes": {
+              "核心行为": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "边界与兼容": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "组合场景": {
+                "earned": 0,
+                "possible": 1,
+                "pending": 0
+              }
+            }
+          },
+          {
+            "id": "label_index",
+            "group": "repository",
+            "earned": 3,
+            "total": 5,
+            "score_pct": 60.0,
+            "status": "below_minimum",
+            "failed": [
+              "collisions",
+              "unicode"
+            ],
+            "blockers": [],
+            "pending": [],
+            "axes": {
+              "核心行为": {
+                "earned": 1,
+                "possible": 2,
+                "pending": 0
+              },
+              "组合场景": {
+                "earned": 0,
+                "possible": 1,
+                "pending": 0
+              },
+              "边界与兼容": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              }
+            }
+          },
+          {
+            "id": "loan_desk",
+            "group": "repository",
+            "earned": 5,
+            "total": 5,
+            "score_pct": 100.0,
+            "status": "pass",
+            "failed": [],
+            "blockers": [],
+            "pending": [],
+            "axes": {
+              "边界与兼容": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "核心行为": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "组合场景": {
+                "earned": 1,
+                "possible": 1,
+                "pending": 0
+              }
+            }
+          },
+          {
+            "id": "loan_gaps",
+            "group": "greenfield",
+            "earned": 5,
+            "total": 5,
+            "score_pct": 100.0,
+            "status": "pass",
+            "failed": [],
+            "blockers": [],
+            "pending": [],
+            "axes": {
+              "核心行为": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "边界与兼容": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "组合场景": {
+                "earned": 1,
+                "possible": 1,
+                "pending": 0
+              }
+            }
+          },
+          {
+            "id": "tray_batches",
+            "group": "greenfield",
+            "earned": 4,
+            "total": 5,
+            "score_pct": 80.0,
+            "status": "pass",
+            "failed": [
+              "limits"
+            ],
+            "blockers": [],
+            "pending": [],
+            "axes": {
+              "组合场景": {
+                "earned": 1,
+                "possible": 1,
+                "pending": 0
+              },
+              "边界与兼容": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "核心行为": {
+                "earned": 1,
+                "possible": 2,
+                "pending": 0
+              }
+            }
+          },
+          {
+            "id": "visit_peaks",
+            "group": "greenfield",
+            "earned": 3,
+            "total": 5,
+            "score_pct": 60.0,
+            "status": "below_minimum",
+            "failed": [
+              "plateaus",
+              "ties"
+            ],
+            "blockers": [],
+            "pending": [],
+            "axes": {
+              "边界与兼容": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "核心行为": {
+                "earned": 1,
+                "possible": 2,
+                "pending": 0
+              },
+              "组合场景": {
+                "earned": 0,
+                "possible": 1,
+                "pending": 0
+              }
+            }
+          }
+        ]
+      },
+      "candidate": {
+        "policy": "equal-points",
+        "policy_sha256": "450920571a0371faf65488f354dd0f0d9b0ef97f9ff85bf326096d73435fa955",
+        "evidence_sha256": "8db48f0e821ba4427c998835a49bcc9bcc25236b3c489ad585c40cac2fef3580",
+        "count": 6,
+        "passed": 6,
+        "overall_pct": 96.67,
+        "tasks": [
+          {
+            "id": "gallery_hours",
+            "group": "repository",
+            "earned": 5,
+            "total": 5,
+            "score_pct": 100.0,
+            "status": "pass",
+            "failed": [],
+            "blockers": [],
+            "pending": [],
+            "axes": {
+              "核心行为": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "边界与兼容": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "组合场景": {
+                "earned": 1,
+                "possible": 1,
+                "pending": 0
+              }
+            }
+          },
+          {
+            "id": "label_index",
+            "group": "repository",
+            "earned": 4,
+            "total": 5,
+            "score_pct": 80.0,
+            "status": "pass",
+            "failed": [
+              "rebuild"
+            ],
+            "blockers": [],
+            "pending": [],
+            "axes": {
+              "核心行为": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "组合场景": {
+                "earned": 1,
+                "possible": 1,
+                "pending": 0
+              },
+              "边界与兼容": {
+                "earned": 1,
+                "possible": 2,
+                "pending": 0
+              }
+            }
+          },
+          {
+            "id": "loan_desk",
+            "group": "repository",
+            "earned": 5,
+            "total": 5,
+            "score_pct": 100.0,
+            "status": "pass",
+            "failed": [],
+            "blockers": [],
+            "pending": [],
+            "axes": {
+              "边界与兼容": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "核心行为": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "组合场景": {
+                "earned": 1,
+                "possible": 1,
+                "pending": 0
+              }
+            }
+          },
+          {
+            "id": "loan_gaps",
+            "group": "greenfield",
+            "earned": 5,
+            "total": 5,
+            "score_pct": 100.0,
+            "status": "pass",
+            "failed": [],
+            "blockers": [],
+            "pending": [],
+            "axes": {
+              "核心行为": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "边界与兼容": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "组合场景": {
+                "earned": 1,
+                "possible": 1,
+                "pending": 0
+              }
+            }
+          },
+          {
+            "id": "tray_batches",
+            "group": "greenfield",
+            "earned": 5,
+            "total": 5,
+            "score_pct": 100.0,
+            "status": "pass",
+            "failed": [],
+            "blockers": [],
+            "pending": [],
+            "axes": {
+              "组合场景": {
+                "earned": 1,
+                "possible": 1,
+                "pending": 0
+              },
+              "边界与兼容": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "核心行为": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              }
+            }
+          },
+          {
+            "id": "visit_peaks",
+            "group": "greenfield",
+            "earned": 5,
+            "total": 5,
+            "score_pct": 100.0,
+            "status": "pass",
+            "failed": [],
+            "blockers": [],
+            "pending": [],
+            "axes": {
+              "边界与兼容": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "核心行为": {
+                "earned": 2,
+                "possible": 2,
+                "pending": 0
+              },
+              "组合场景": {
+                "earned": 1,
+                "possible": 1,
+                "pending": 0
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "changed_verdicts": {
+    "baseline": [
+      {
+        "id": "label_index",
+        "before": "blocked",
+        "after": "below_minimum"
+      }
+    ],
+    "candidate": [
+      {
+        "id": "label_index",
+        "before": "blocked",
+        "after": "pass"
+      }
+    ]
+  },
+  "check_changes": {
+    "improved": [
+      "gallery_hours.rollover",
+      "label_index.collisions",
+      "label_index.unicode",
+      "tray_batches.limits",
+      "visit_peaks.plateaus",
+      "visit_peaks.ties"
+    ],
+    "regressed": [
+      "label_index.rebuild"
+    ]
+  }
+}

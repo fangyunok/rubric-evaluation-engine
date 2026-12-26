@@ -1,0 +1,138 @@
+{
+  "revision": "equal-points",
+  "minimum_pct": 80,
+  "overrides": {
+    "loan_gaps": {
+      "empty": {
+        "points": 1,
+        "required": false
+      },
+      "clipped": {
+        "points": 1,
+        "required": false
+      },
+      "touching": {
+        "points": 1,
+        "required": false
+      },
+      "unordered": {
+        "points": 1,
+        "required": false
+      },
+      "invalid": {
+        "points": 1,
+        "required": false
+      }
+    },
+    "visit_peaks": {
+      "empty": {
+        "points": 1,
+        "required": false
+      },
+      "overlap": {
+        "points": 1,
+        "required": false
+      },
+      "ties": {
+        "points": 1,
+        "required": false
+      },
+      "plateaus": {
+        "points": 1,
+        "required": false
+      },
+      "invalid": {
+        "points": 1,
+        "required": false
+      }
+    },
+    "tray_batches": {
+      "empty": {
+        "points": 1,
+        "required": false
+      },
+      "ordered": {
+        "points": 1,
+        "required": false
+      },
+      "limits": {
+        "points": 1,
+        "required": false
+      },
+      "duplicates": {
+        "points": 1,
+        "required": false
+      },
+      "invalid": {
+        "points": 1,
+        "required": false
+      }
+    },
+    "gallery_hours": {
+      "weekly": {
+        "points": 1,
+        "required": false
+      },
+      "override": {
+        "points": 1,
+        "required": false
+      },
+      "closed": {
+        "points": 1,
+        "required": false
+      },
+      "rollover": {
+        "points": 1,
+        "required": false
+      },
+      "invalid": {
+        "points": 1,
+        "required": false
+      }
+    },
+    "label_index": {
+      "legacy": {
+        "points": 1,
+        "required": false
+      },
+      "unicode": {
+        "points": 1,
+        "required": false
+      },
+      "aliases": {
+        "points": 1,
+        "required": false
+      },
+      "collisions": {
+        "points": 1,
+        "required": false
+      },
+      "rebuild": {
+        "points": 1,
+        "required": false
+      }
+    },
+    "loan_desk": {
+      "legacy": {
+        "points": 1,
+        "required": false
+      },
+      "reserve": {
+        "points": 1,
+        "required": false
+      },
+      "conflict": {
+        "points": 1,
+        "required": false
+      },
+      "release": {
+        "points": 1,
+        "required": false
+      },
+      "atomicity": {
+        "points": 1,
+        "required": false
+      }
+    }
+  }
+}

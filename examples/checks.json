@@ -1,0 +1,90 @@
+{
+  "baseline": {
+    "loan_gaps": {
+      "empty": true,
+      "clipped": true,
+      "touching": true,
+      "unordered": true,
+      "invalid": true
+    },
+    "visit_peaks": {
+      "empty": true,
+      "overlap": true,
+      "ties": false,
+      "plateaus": false,
+      "invalid": true
+    },
+    "tray_batches": {
+      "empty": true,
+      "ordered": true,
+      "limits": false,
+      "duplicates": true,
+      "invalid": true
+    },
+    "gallery_hours": {
+      "weekly": true,
+      "override": true,
+      "closed": true,
+      "rollover": false,
+      "invalid": true
+    },
+    "label_index": {
+      "legacy": true,
+      "unicode": false,
+      "aliases": true,
+      "collisions": false,
+      "rebuild": true
+    },
+    "loan_desk": {
+      "legacy": true,
+      "reserve": true,
+      "conflict": true,
+      "release": true,
+      "atomicity": true
+    }
+  },
+  "candidate": {
+    "loan_gaps": {
+      "empty": true,
+      "clipped": true,
+      "touching": true,
+      "unordered": true,
+      "invalid": true
+    },
+    "visit_peaks": {
+      "empty": true,
+      "overlap": true,
+      "ties": true,
+      "plateaus": true,
+      "invalid": true
+    },
+    "tray_batches": {
+      "empty": true,
+      "ordered": true,
+      "limits": true,
+      "duplicates": true,
+      "invalid": true
+    },
+    "gallery_hours": {
+      "weekly": true,
+      "override": true,
+      "closed": true,
+      "rollover": true,
+      "invalid": true
+    },
+    "label_index": {
+      "legacy": true,
+      "unicode": true,
+      "aliases": true,
+      "collisions": true,
+      "rebuild": false
+    },
+    "loan_desk": {
+      "legacy": true,
+      "reserve": true,
+      "conflict": true,
+      "release": true,
+      "atomicity": true
+    }
+  }
+}
